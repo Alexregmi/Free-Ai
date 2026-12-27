@@ -1,0 +1,6 @@
+{
+  "name": "Autonomous AI Companion",
+  "description": "A sandboxed autonomous AI companion with explicit permission gating, human-like thought cycles, real-time voice conversation and voice style conversion, embedded video exploration, topic research, and a live editable notepad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

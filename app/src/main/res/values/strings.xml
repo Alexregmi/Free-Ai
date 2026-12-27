@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Autonomous AI Companion</string>
+    <string name="nav_companion">Companion</string>
+    <string name="nav_media">Media</string>
+    <string name="nav_notes">Notes</string>
+    <string name="nav_voice">Voice &amp; Chat</string>
+    <string name="sandbox_notice_title">Safety &amp; Sandbox Notice</string>
+    <string name="sandbox_notice_body">All autonomous actions run safely inside this app’s virtual workspace. Granting Full Autonomous Access never takes over your real OS, filesystem, or private accounts — it lets the AI pick moods, explore curated videos, research topics, write notes, and talk with you in real time. You can pause or revoke access instantly at any time.</string>
+    <string name="btn_grant_access">Grant Full Autonomous Access</string>
+    <string name="btn_revoke_access">Revoke Access / Stop</string>
+    <string name="btn_pick_next">Let AI Pick Next Action</string>
+    <string name="composer_nudge_hint">Chat or nudge the AI (e.g., “Watch space” or “Notes on Mars”)…</string>
+    <string name="notification_channel_name">Autonomous AI Companion</string>
+    <string name="notification_channel_desc">Status updates from your sandbox companion</string>
+    <string name="composer_placeholder">Message your AI companion…</string>
+    <string name="empty_chat_title">Ready to explore</string>
+    <string name="empty_chat_subtitle">Start chatting or grant autonomous access to begin.</string>
+    <string name="empty_audit_title">No actions logged yet</string>
+    <string name="empty_audit_subtitle">Autonomous and manual events will appear here.</string>
+    <string name="empty_council_title">No council messages yet</string>
+    <string name="empty_council_subtitle">Start a conversation with your agents.</string>
+</resources>
